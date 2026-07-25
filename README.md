@@ -25,9 +25,9 @@
 
 ---
 
-## Pallas V0
+## Pallas Personal Edition Beta
 
-Pallas V0 is the first installable desktop preview of Pallas.
+Pallas v0.6.3 is the first Windows Personal Edition Beta intended for broader user testing.
 
 Most AI study tools treat course materials as isolated documents. Pallas
 instead builds a course workspace around:
@@ -41,7 +41,15 @@ instead builds a course workspace around:
 
 The current release is:
 
-**Pallas v0.5.8 — Windows Desktop Preview**
+**Pallas v0.6.3 — Windows Personal Edition Beta**
+
+### v0.6.3 Highlights
+
+- guided Ollama installation and local model onboarding
+- Setup consolidated into Settings
+- Course Import moved into a dedicated modal
+- improved Windows packaging and launcher validation
+- broader Personal Edition beta testing
 
 ---
 
@@ -142,7 +150,7 @@ Other courses are not affected.
 
 ## Privacy and Local Storage
 
-Pallas V0 is local-first.
+Pallas is local-first.
 
 Course files, extracted text, retrieval indexes, settings, and generated
 study data remain on the user's computer.
@@ -155,7 +163,7 @@ Default data directory:
 Uninstalling the application does not automatically delete this data
 directory.
 
-Pallas V0 does not include:
+Pallas currently does not include:
 
 cloud accounts
 cloud synchronization
@@ -180,22 +188,22 @@ https://github.com/qinch002-cmyk/Pallas/releases/latest
 
 Download:
 
-PallasSetup-v0.5.8.exe
+PallasSetup-v0.6.3.exe
 
 Direct download:
 
-https://github.com/qinch002-cmyk/Pallas/releases/download/v0.5.8/PallasSetup-v0.5.8.exe
+https://github.com/qinch002-cmyk/Pallas/releases/download/v0.6.3/PallasSetup-v0.6.3.exe
 2. Verify the Installer
 
 Expected SHA-256:
 
-__9D462978AA4A87B71D06953B8163079234D79A4D9A2060EA982E97E8FDF43F1D__
+**C0989E3525A574F193107BE23525F14F794036F39E4D0CF63F79A8624EEA8A04**
 
 Verify with PowerShell:
 
 Get-FileHash `
-    .\PallasSetup-v0.5.8.exe `
-    -Algorithm 9D462978AA4A87B71D06953B8163079234D79A4D9A2060EA982E97E8FDF43F1D
+    .\PallasSetup-v0.6.3.exe `
+    -Algorithm SHA256
 
 Only continue when the calculated hash matches the value above.
 
@@ -203,7 +211,7 @@ Only continue when the calculated hash matches the value above.
 
 Double-click:
 
-PallasSetup-v0.5.8.exe
+PallasSetup-v0.6.3.exe
 
 Pallas currently does not use a commercial code-signing certificate.
 Windows SmartScreen may display a warning.
@@ -260,7 +268,7 @@ Evidence
 Intelligence
 Current Limitations
 
-Pallas V0 is an early desktop preview.
+Pallas v0.6.3 is an early Personal Edition Beta.
 
 Current limitations include:
 
