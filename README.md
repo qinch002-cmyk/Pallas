@@ -37,6 +37,73 @@
 
 ---
 
+<!-- PALLAS-PRODUCT-INTRO:START -->
+
+## The course is the unit of intelligence.
+
+Most AI study tools see the same thing: **documents, chunks, and a chat box**.
+
+Students experience something far more complex:
+
+- a professor who repeatedly emphasizes certain ideas
+- lectures that build on one another over time
+- quizzes and exams with recognizable patterns
+- concepts that connect across files and weeks
+- weak areas that cannot be understood from one isolated paragraph
+- evidence that must remain traceable to the original source
+
+**Pallas is built around that reality.**
+
+It turns course materials into a structured, evolving course workspace—then uses that workspace to support study, practice, evidence inspection, course intelligence, and concept-level navigation.
+
+> **Pallas does not merely answer questions from your files. It builds a traceable model of the course you are actually taking.**
+
+### From documents to course intelligence
+
+| Ordinary document chat | Pallas |
+|---|---|
+| Treats every file as an isolated source | Organizes evidence around one active course |
+| Retrieves a few matching chunks | Connects original evidence, Course Wiki concepts, and course context |
+| Produces an answer and moves on | Preserves source identity and reverse traceability |
+| Ignores lecture flow and assessment structure | Surfaces topic emphasis, professor tendencies, assessment patterns, and readiness |
+| Generates generic practice questions | Builds exam and quiz practice from retrieved course evidence |
+| Hides knowledge structure inside embeddings | Exposes a navigable Wiki RAG knowledge map |
+
+### Five systems working as one
+
+| System | What it does |
+|---|---|
+| **Study** | Answers course questions with visible supporting evidence |
+| **Practice** | Generates exam and quiz preparation from the active course |
+| **Evidence** | Shows trusted materials, chunks, coverage, and retrieval boundaries |
+| **Course Intelligence** | Surfaces emphasis, recurring concepts, assessment signals, and readiness |
+| **Wiki RAG** | Turns the course into an explorable network of concepts and sources |
+
+### Why Pallas feels different
+
+**Course Wiki Autopilot**  
+Imported materials are not left as a pile of files. Pallas can compile and maintain a Course Wiki containing concepts, source-linked pages, course structure, and update history. Wiki writes are evidence-validated, atomic, backed up, and recoverable.
+
+**Evidence-first answers**  
+Study responses can combine original course chunks with relevant Course Wiki pages while preserving where the evidence came from. Internal extraction paths stay hidden; users see the original document identity.
+
+**A knowledge map you can actually explore**  
+Wiki RAG exposes concepts and relationships as a full-screen interactive map. Users can fit the complete graph to the viewport, filter knowledge and source types, zoom through the course structure, and open individual concept pages.
+
+**Professor-aware course intelligence**  
+Pallas is designed to reason about the course as delivered—not merely the textbook topic. It can surface recurring concepts, emphasis patterns, assessment signals, evidence coverage, and professor tendencies from the materials available to it.
+
+**Local-first by design**  
+Course files, indexes, generated Wiki pages, settings, and study data remain on the user's Windows machine. Pallas runs with a locally selected Ollama model and does not require a cloud account.
+
+<p align="center">
+  <strong>Files become evidence. Evidence becomes structure. Structure becomes course intelligence.</strong>
+</p>
+
+<!-- PALLAS-PRODUCT-INTRO:END -->
+
+---
+
 ## Install in three steps
 
 1. **Download the Windows installer:**  
