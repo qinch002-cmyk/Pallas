@@ -17,300 +17,122 @@
   Study your course as a course—not as a pile of disconnected documents.
 </p>
 
-<p align="center">
-  <a href="https://github.com/qinch002-cmyk/Pallas/releases/latest">
-    Download Pallas for Windows
+<h2 align="center">
+  <a href="https://github.com/qinch002-cmyk/Pallas/releases/download/v1.0.0-rc.2/PallasSetup-v1.0.0-rc.2.exe">
+    ⬇ Download Pallas for Windows
   </a>
+</h2>
+
+<p align="center">
+  <strong>v1.0.0-rc.2 · Windows 10/11 · 64-bit · Release Candidate</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/qinch002-cmyk/Pallas/releases/tag/v1.0.0-rc.2">Release page</a>
+  ·
+  <a href="https://github.com/qinch002-cmyk/Pallas/releases/download/v1.0.0-rc.2/SHA256SUMS.txt">SHA-256 checksums</a>
+  ·
+  <a href="https://github.com/qinch002-cmyk/Pallas/issues">Report an issue</a>
 </p>
 
 ---
 
-## Pallas Personal Edition Beta
+## Install in three steps
 
-Pallas v0.6.3 is the first Windows Personal Edition Beta intended for broader user testing.
+1. **Download the Windows installer:**  
+   [PallasSetup-v1.0.0-rc.2.exe](https://github.com/qinch002-cmyk/Pallas/releases/download/v1.0.0-rc.2/PallasSetup-v1.0.0-rc.2.exe)
+2. Run the installer. Windows SmartScreen may warn because Pallas does not yet use a commercial code-signing certificate; verify the filename and SHA-256 before continuing.
+3. Launch Pallas from the Windows Start menu and select an available local Ollama model in **Settings → Model**.
 
-Most AI study tools treat course materials as isolated documents. Pallas
-instead builds a course workspace around:
+Pallas is distributed as a native Windows application. Users do not need to install Python, Node.js, npm, Git, or a development server.
 
-- lecture flow
-- topic emphasis
-- course evidence
-- assessment patterns
-- professor tendencies
-- student practice needs
+## What is included in v1.0.0-rc.2
 
-The current release is:
+- **Course-centred Study workspace** grounded in imported course evidence.
+- **Course Wiki Autopilot** with evidence validation, atomic writes, backups, and rollback.
+- **Wiki RAG knowledge map** with full-screen navigation and automatic fit-to-view.
+- **Course Wiki evidence bridge** connecting Study answers to relevant Wiki concepts.
+- **Original-document source identity** without exposing internal extraction filenames.
+- **Shared Wiki promotion boundary** with source-course provenance.
+- **Practice modes** for exam and quiz preparation.
+- **Course Intelligence** for topic emphasis, assessment patterns, professor tendencies, evidence coverage, and course readiness.
+- **Local-first storage** for course files, indexes, settings, and generated study data.
+- **Windows packaging polish** including Pallas icons, hidden child processes, and stale-build/cache rejection.
 
-**Pallas v0.6.3 — Windows Personal Edition Beta**
+## Core workflow
 
-### v0.6.3 Highlights
+1. Create a course.
+2. Import syllabi, lecture notes, transcripts, PDFs, Word documents, PowerPoint slides, review materials, and other permitted course files.
+3. Let Pallas extract, index, organize, and connect the course evidence.
+4. Use **Study**, **Practice**, **Evidence**, **Intelligence**, and **Wiki RAG** from one course workspace.
 
-- guided Ollama installation and local model onboarding
-- Setup consolidated into Settings
-- Course Import moved into a dedicated modal
-- improved Windows packaging and launcher validation
-- broader Personal Edition beta testing
+Only import materials that you are permitted to access and process.
 
----
+## Privacy and local storage
 
-## Features
-
-### Native Windows Application
-
-Pallas launches as an independent desktop application.
-
-Users do not need to install:
-
-- Python
-- Node.js
-- npm
-- Git
-- a development server
-
-Pallas opens in its own desktop window rather than a browser tab.
-
-### Local Course Library
-
-Create, switch between, and manage multiple courses from one installation.
-
-Supported materials include:
-
-- syllabi
-- lecture notes
-- lecture transcripts
-- PDF documents
-- Word documents
-- PowerPoint slides
-- professor-provided review materials
-- permitted past quizzes and exams
-
-### Course-Aware Study
-
-Ask questions about the active course and receive answers grounded in the
-available course evidence.
-
-Pallas is designed to distinguish between:
-
-- claims supported by course materials
-- broader explanatory knowledge
-- missing or insufficient evidence
-
-### Practice V2
-
-Generate course-aware practice through two dedicated modes:
-
-- **Exam Practice**
-- **Quiz Practice**
-
-Practice generation uses retrieved evidence, course topics, and detected
-assessment patterns instead of producing unrelated generic questions.
-
-### Evidence Workspace
-
-Inspect the materials supporting the course:
-
-- trusted sources
-- imported documents
-- extracted text
-- indexed chunks
-- evidence boundaries
-- retrieval warnings
-
-### Course Intelligence
-
-Pallas surfaces course-level signals such as:
-
-- topic emphasis
-- recurring concepts
-- assessment patterns
-- professor tendencies
-- evidence coverage
-- course readiness
-
-### Wiki-Enhanced Retrieval
-
-Pallas connects related concepts, course evidence, topic structure, and
-learning context rather than treating every file as an isolated document.
-
-### Local Course Deletion
-
-Courses can be permanently deleted inside Pallas.
-
-Deletion removes the selected course's:
-
-- course files
-- extracted content
-- retrieval chunks
-- vector records
-- generated reports
-
-Other courses are not affected.
-
----
-
-## Privacy and Local Storage
-
-Pallas is local-first.
-
-Course files, extracted text, retrieval indexes, settings, and generated
-study data remain on the user's computer.
+Pallas is local-first. Course files, extracted text, retrieval indexes, settings, and generated study data remain on the user's computer.
 
 Default data directory:
 
 ```text
 %LOCALAPPDATA%\Pallas
+```
 
-Uninstalling the application does not automatically delete this data
-directory.
+Uninstalling the application does not automatically delete this data directory.
 
-Pallas currently does not include:
+Pallas currently does not include cloud accounts, cloud synchronization, or remote course storage. The language model itself is not bundled with Pallas.
 
-cloud accounts
-cloud synchronization
-remote course storage
-System Requirements
-Windows 10 or Windows 11
-64-bit operating system
-Ollama for local AI generation
-sufficient RAM and storage for the selected local model
+## System requirements
 
-The installer checks for Microsoft Edge WebView2 Runtime and can install
-the Microsoft Evergreen Runtime when it is missing.
+- Windows 10 or Windows 11
+- 64-bit operating system
+- Microsoft Edge WebView2 Runtime
+- Ollama for local AI generation
+- Sufficient RAM and storage for the selected local model
 
-The language model itself is not bundled with Pallas.
+The installer can install the Microsoft Edge WebView2 Evergreen Runtime when it is missing.
 
-Installation
-1. Download Pallas
+## Verify the installer
 
-Open the latest release:
+Download the published checksum file:
 
-https://github.com/qinch002-cmyk/Pallas/releases/latest
+[SHA256SUMS.txt](https://github.com/qinch002-cmyk/Pallas/releases/download/v1.0.0-rc.2/SHA256SUMS.txt)
 
-Download:
+Then verify the installer with PowerShell:
 
-PallasSetup-v0.6.3.exe
-
-Direct download:
-
-https://github.com/qinch002-cmyk/Pallas/releases/download/v0.6.3/PallasSetup-v0.6.3.exe
-2. Verify the Installer
-
-Expected SHA-256:
-
-**C0989E3525A574F193107BE23525F14F794036F39E4D0CF63F79A8624EEA8A04**
-
-Verify with PowerShell:
-
+```powershell
 Get-FileHash `
-    .\PallasSetup-v0.6.3.exe `
+    .\PallasSetup-v1.0.0-rc.2.exe `
     -Algorithm SHA256
+```
 
-Only continue when the calculated hash matches the value above.
+Only continue when the calculated hash matches the value published in `SHA256SUMS.txt`.
 
-3. Run the Installer
+## Current limitations
 
-Double-click:
+Pallas v1.0.0-rc.2 is a Windows Release Candidate.
 
-PallasSetup-v0.6.3.exe
-
-Pallas currently does not use a commercial code-signing certificate.
-Windows SmartScreen may display a warning.
-
-Only continue when:
-
-the installer came from this repository
-the filename is correct
-the SHA-256 checksum matches
-
-Then select:
-
-More info
-→ Run anyway
-4. Install Ollama
-
-Download Ollama for Windows:
-
-https://ollama.com/download
-
-Install Ollama, start it, and download a local model appropriate for your
-computer.
-
-5. Launch Pallas
-
-Open Pallas from:
-
-the Windows Start menu
-the optional desktop shortcut
-6. Select a Model
-
-Inside Pallas:
-
-Settings
-→ Model
-
-Select an available Ollama model.
-
-7. Create a Course
-
-Inside Pallas:
-
-Courses
-→ Create Course
-→ Import Materials
-
-Only import materials that you are permitted to access and process.
-
-After preparing the course, use:
-
-Study
-Practice
-Evidence
-Intelligence
-Current Limitations
-
-Pallas v0.6.3 is an early Personal Edition Beta.
-
-Current limitations include:
-
-Windows-only desktop release
-Ollama is required for local AI generation
-no cloud synchronization
-no user accounts
-no mobile application
-output quality depends on the selected model
-output quality depends on available course evidence
+- Windows-only desktop release
+- Ollama is required for local AI generation
+- No cloud synchronization
+- No user accounts
+- No mobile application
+- Output quality depends on the selected model and available course evidence
 
 Always verify important answers against the original course sources.
 
-Responsible Use
+## Responsible use
 
-Pallas is a study-support tool.
+Pallas is a study-support tool. Do not use it to violate university or course policies, process private materials without permission, redistribute copyrighted course content, obtain unauthorized exam materials, or misrepresent AI-generated work as your own.
 
-Do not use it to:
+Users are responsible for ensuring that imported materials may legally and ethically be processed.
 
-violate university or course policies
-process private materials without permission
-redistribute copyrighted course content
-obtain unauthorized exam materials
-misrepresent AI-generated work as your own
+## Repository policy
 
-Users are responsible for ensuring that imported materials may legally
-and ethically be processed.
+This public repository contains official Pallas desktop releases and user documentation. The Pallas source repository is maintained privately and is not distributed through this repository.
 
-Repository Policy
+Third-party components remain subject to their respective licenses and copyright notices.
 
-This public repository contains official Pallas desktop releases and user
-documentation.
+## Feedback
 
-The Pallas source repository is maintained privately and is not distributed
-through this repository.
-
-Third-party components remain subject to their respective licenses and
-copyright notices.
-
-Feedback
-
-Pallas V0 is under active development.
-
-Bug reports and reproducible feedback may be submitted through GitHub
-Issues.
+Bug reports and reproducible feedback may be submitted through [GitHub Issues](https://github.com/qinch002-cmyk/Pallas/issues).
